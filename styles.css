@@ -13,13 +13,13 @@ body {
 }
 
 .card {
-    background-color: #1f2a3b;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 20px;
-    height: 120dvh;
-    width: 35dvw;
-    padding: 20px;
-    margin: 20px;
+  background-color: #1f2a3b;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 440px;
+  padding: 32px 24px;
+  margin: 20px auto;
 }
 
 .icon {
